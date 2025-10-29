@@ -1,0 +1,88 @@
+#container
+	{
+		width: 1920px;
+		margin-left: auto;
+		margin-right: auto;
+		background-color: yellow;
+	}
+	#logo
+	{
+		background-color: #808080;
+		color: black;
+		text-align: center;
+		padding: 15px 20px;
+		width: 1920px;
+		margin-left: auto;
+		margin-right: auto;
+		font-family: Arial;
+		font-size: 40px;
+	
+	}
+	#nav
+	{
+		background-color: black;
+		color: white;
+		text-align: left;
+		padding: 15px 20px;
+		width: 1920px;
+		margin-left: auto;
+		margin-right: auto;
+	    font-family: Arial;
+		font-size: 20px;
+		text-decoration: none;
+		;
+	}
+	#content
+	{
+		float: left;
+		padding: 20px;
+		width: 1920px;
+		height: 1380px;
+		background-color: lightgray;
+		margin-left: auto;
+		margin-right: auto;
+		color: black;
+	}
+	#stopka
+	{
+		clear: both;
+		background-color: black;
+		color: white;
+		text-align: center;
+		padding: 20px;
+	}
+    a{
+		color: white;
+		text-decoration: none;
+		padding: 14px 14px;
+	}
+	a:hover {
+    background-color: #575757;
+	}
+	
+.dropdown-content {
+  display: none;
+  position: absolute;
+  
+}
+
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropbtn {
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: white;
+  font-size:20px;
+  
+}
+
+.dropdown-content a {
+  display: block;
+  text-decoration: none;
+  color: black;
+ 
+}
